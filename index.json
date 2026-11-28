@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-honor-medal",
+  "kind": "honor_medal",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:41:16.003239+00:00",
+  "bundleCount": 1,
+  "fileCount": 1,
+  "totalBytes": 3904,
+  "files": [
+    {
+      "path": "medal/icon_degree_medal1.png",
+      "bundleName": "honor_medal/medal",
+      "sha256": "8b4b283cc4ad96c48e506b35d3ad106822ae75351403ad390ff4b8baa5547a64",
+      "size": 3904,
+      "width": 64,
+      "height": 72
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/honor_medal/medal",
+      "bundleName": "honor_medal/medal",
+      "sha256": "01da625cf47ebad6e8b2f997cdec0ef953bf954453a015564b61794a52e154d4",
+      "size": 6407
+    }
+  ],
+  "bundleBytes": 6407
+}

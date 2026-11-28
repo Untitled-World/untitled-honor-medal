@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-honor-medal",
+  "kind": "honor_medal",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-honor-medal/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-honor-medal/",
+  "status": "ready"
+}
